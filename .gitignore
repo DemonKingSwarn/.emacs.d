@@ -1,9 +1,7 @@
 eln-cache/
 elpa/
 auto-save-list/
-straight/
 var/
 etc/
-
+history
 init.el~
-configuration.el
