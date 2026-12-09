@@ -1,0 +1,66 @@
+;;; doom-tartarus-theme.el --- Tartarus colors for Doom Themes -*- lexical-binding: t; -*-
+
+(require 'doom-themes)
+
+(def-doom-theme doom-tartarus
+  "A dark red and brown theme based on the Tartarus palette."
+
+  ((bg          '("#180000" nil "black"))
+   (bg-alt      '("#1e1200" nil "black"))
+   (base0       '("#2f1202" nil "black"))
+   (base1       '("#421502" nil "black"))
+   (base2       '("#4b0303" nil "black"))
+   (base3       '("#805640" nil "brightblack"))
+   (base4       '("#a47760" nil "brightblack"))
+   (base5       '("#c5a58c" nil "brightblack"))
+   (base6       '("#e0bda1" nil "white"))
+   (base7       '("#f3ddc5" nil "white"))
+   (base8       '("#fff1dd" nil "brightwhite"))
+   (fg          base7)
+   (fg-alt      base6)
+
+   (grey        base4)
+   (red         '("#ff9185" nil "red"))
+   (orange      '("#efa370" nil "brightred"))
+   (green       '("#c5cc89" nil "green"))
+   (teal        '("#c7e9ca" nil "brightcyan"))
+   (yellow      '("#efc273" nil "yellow"))
+   (blue        '("#efa370" nil "blue"))
+   (dark-blue   '("#ffc39e" nil "brightblue"))
+   (magenta     '("#e4a1aa" nil "magenta"))
+   (violet      '("#f6bfca" nil "brightmagenta"))
+   (cyan        '("#acd0b2" nil "cyan"))
+   (dark-cyan   teal)
+
+   (highlight   yellow)
+   (vertical-bar base1)
+   (selection   base2)
+   (builtin     orange)
+   (comments    grey)
+   (doc-comments base5)
+   (constants   orange)
+   (functions   blue)
+   (keywords    magenta)
+   (methods     functions)
+   (operators   cyan)
+   (type        yellow)
+   (strings     green)
+   (variables   fg)
+   (numbers     orange)
+   (region      selection)
+   (error       red)
+   (warning     yellow)
+   (success     green)
+   (vc-modified orange)
+   (vc-added    green)
+   (vc-deleted  red)
+
+   (modeline-bg base0)
+   (modeline-bg-alt base1)
+   (modeline-bg-inactive bg-alt)
+   (modeline-fg fg)
+   (modeline-fg-alt base5))
+
+  ((cursor :background highlight)))
+
+;;; doom-tartarus-theme.el ends here

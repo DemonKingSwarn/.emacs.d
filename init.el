@@ -98,7 +98,12 @@
     "l i" #'eglot-find-implementation
     "l D" #'eglot-find-typeDefinition
     "l m" #'consult-flymake
-    "l h" #'eldoc-box-help-at-point))
+    "l h" #'eldoc-box-help-at-point
+	"m" '(:ignore t :which-key "Multiple cursors")
+	"m l" #'mc/edit-lines
+	"m n" #'mc/mark-next-like-this
+	"m p" #'mc/mark-previous-like-this
+	"m a" #'mc/mark-all-like-this))
 
 (keymap-global-set "<escape>" #'keyboard-escape-quit)
 (keymap-global-set "C-=" #'text-scale-increase)
@@ -111,7 +116,8 @@
   :ensure t
   :demand t
   :config
-  (load-theme 'doom-tokyo-night t)
+  (add-to-list 'custom-theme-load-path (locate-user-emacs-file "themes"))
+  (load-theme 'doom-tartarus t)
   (doom-themes-org-config))
 
 (use-package spacious-padding
@@ -119,7 +125,7 @@
   :hook (after-init . spacious-padding-mode)
   :custom
   (spacious-padding-widths
-   '(:internal-border-width 8 :mode-line-width 1 :tab-width 2
+   '(:internal-border-width 8 :mode-line-width 1 :tab-width 4
      :fringe-width 6 :right-divider-width 10)))
 
 (use-package which-key
@@ -215,6 +221,13 @@
 (use-package eldoc-box
   :ensure t
   :commands eldoc-box-help-at-point)
+
+(use-package multiple-cursors
+  :ensure t
+  :commands (mc/edit-lines
+             mc/mark-next-like-this
+             mc/mark-previous-like-this
+             mc/mark-all-like-this))
 
 (use-package yasnippet :ensure t :hook (prog-mode . yas-minor-mode))
 
