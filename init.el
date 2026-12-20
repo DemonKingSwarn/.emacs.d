@@ -303,11 +303,11 @@
 
 (setq-default tab-width 4
               indent-tabs-mode t
-              truncate-lines t
+              truncate-lines nil
               line-spacing 0.08
               cursor-type 'bar)
 
-(dolist (mode '(global-hl-line-mode global-auto-revert-mode global-so-long-mode
+(dolist (mode '(global-visual-line-mode global-hl-line-mode global-auto-revert-mode global-so-long-mode
                 global-prettify-symbols-mode electric-pair-mode recentf-mode
                 size-indication-mode column-number-mode pixel-scroll-precision-mode
                 savehist-mode save-place-mode delete-selection-mode))
